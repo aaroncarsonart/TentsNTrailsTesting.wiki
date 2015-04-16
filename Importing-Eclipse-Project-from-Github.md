@@ -18,7 +18,7 @@ Here is a mini-tutorial to integrate the Eclipse Project from Github from Eclips
 
 5. In the final view, set the desination directory to where you want the project to live in your computer, and be sure to select the checkbox _import all existing projects after clone finishes_.
 
-   ![](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/Images/06-EnterDestination-SelectImport.png "image")\
+   ![](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/Images/06-EnterDestination-SelectImport.png "image")
 
 Now, your project should be successfully imported into Eclipse, and git is linked correctly with Eclipse so you can manage from Eclipse instead of just the command line.
 
