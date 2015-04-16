@@ -30,24 +30,37 @@ This tutorial will show how to run the tests written for Sprint 6 using both Ecl
 
    Alternatively, you can run the class as a JUnit Test by selecting the menu option _Run >> Run As >> JUnit Test_.
 
-   ![](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/Images/08-RunAsJUnitTest.png "run as JUnit test")
+   ![](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/Images/09-RunAsJUnitTest.png "run as JUnit test")
+
+   After starting the test, the _JUnit_ window will open, and the test will run.  Firefox will start up and run through the test, then the browser will close when the test is finished.  The results are displayed in the _JUnit_ window.  The tests will show in green if ran successfully, or in red or blue if they failed or had an error.
+
+   ![](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/Images/10-JUnitTestResults.png "test results").
 
 
-
-5. Open `RegressionTestSuite.java`.  This is a test suite, which defines a test suite of classes to run.  The basic anatomy of a test suite class is:
+5. You can run more than one JUnit test class with test suites.  Test suites allow you to run multiple test classes in a sequential order.  The basic anatomy of a test suite class is:
 
    ```java
+
+   // required annotations
    @RunWith(Suite.class)
    @Suite.SuiteClasses({
+
+       // list your test classes here, in order you want them to run.
        MyTestClass1.class,
        MyTestClass2.class,
        MyTestClass3.class
    })
    
+   // declare the class, but leave the definition empty
    public class MyExampleTestSuite {}
+
    ```
    
-   Any java class can be listed in the annotation `@Suite.SuiteClasses({});`, but only methods with the annotations `@Before`, `@Test`, and `@After` will be invoked.  So, you should list any JUnit test classes exported from Selenium here in th
+   Any java class can be listed in the annotation `@Suite.SuiteClasses({});`, but only methods with the annotations `@Before`, `@Test`, and `@After` will be invoked.  You should list any JUnit test classes exported from Selenium, or any custom test classes you write, here.  In the above example, `MyTestClass1.class` will be ran first, followed by `MyTestClass2.class`, because of how I entered them.  You can have test cases run multiple times, if you list them more than once.  The actual class itself requires no definition.
+
+   To run a test suite, open `RegressionTestSuite.java`.  This contains all test classes written for sprints 5 and 6.  Run as shown in Step 3, and each test will run, opening and closing Firefox in between the tests, and the progress will be displayed in the _JUnit_ window. 
+
+   ![](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/Images/11-JUnitTestSuiteProgress.png "Test Suite Progress")
 
 
-4.  _More to come soon!_
+_More to come soon!_
