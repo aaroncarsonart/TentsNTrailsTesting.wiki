@@ -63,7 +63,7 @@ This tutorial will show how to run the tests written for Sprint 6 using both the
 
 ### Run JUnit tests using a _main()_ method
 
-1. To run the test cases from the command line, write a class with a main method instantiating a new instance of `JUnitCore` and pass it the TestSuite class you want to run.  See this example code:
+1. To run the test cases explicitly from code, write a class with a main method instantiating a new instance of `JUnitCore` and pass it the TestSuite class you want to run.  See this example code:
 
    ```java
    import org.junit.runner.Computer;
@@ -87,6 +87,6 @@ This tutorial will show how to run the tests written for Sprint 6 using both the
    
    ```
 
-   To see and run an example of this code, open [`JUnitFromCommandLineExample.java`](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/TentsNTrailsTesting/src/com/tentsntrails/testing/JUnitFromCommandLineExample.java "source code") from the project file.
+   To see and run an example of this code, open [`JUnitFromCommandLineExample.java`](https://github.com/aaroncarsonart/TentsNTrailsTesting/blob/master/TentsNTrailsTesting/src/com/tentsntrails/testing/JUnitFromCommandLineExample.java "source code") from the project file and run the code using the `Run` toolbar button.
 
-_More to come soon!_
+   This code can run from the command line, but I am unsure of the needed arguments to reference the files in Eclipse's package structure.
